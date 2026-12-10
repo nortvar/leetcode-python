@@ -3,11 +3,11 @@
 My personal repository with Python solutions and explanations for LeetCode problems.
 
 ## 📊 Progress
-- **Easy:** 0
+- **Easy:** 1
 - **Medium:** 0
 - **Hard:** 0
 - ──────────
-- **Total:** 0
+- **Total:** 1
 
 ## 🗂 Structure
 Solutions are organized by difficulty level (problem descriptions and explanations are included inside each file):
