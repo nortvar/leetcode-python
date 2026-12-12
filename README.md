@@ -4,10 +4,10 @@ My personal repository with Python solutions and explanations for LeetCode probl
 
 ## 📊 Progress
 - **Easy:** 7
-- **Medium:** 3
-- **Hard:** 0
+- **Medium:** 4
+- **Hard:** 1
 - ──────────
-- **Total:** 10
+- **Total:** 12
 
 ## 🗂 Structure
 Solutions are organized by difficulty level (problem descriptions and explanations are included inside each file):
