@@ -1,6 +1,6 @@
 """
 3. Longest Substring Without Repeating Characters (Medium)
-https://leetcode.com
+https://leetcode.com/problems/longest-substring-without-repeating-characters/
 
 Problem:
 Given a string s, find the length of the longest substring without duplicate characters.
