@@ -1,16 +1,16 @@
+
 # LeetCode Solutions in Python 🐍
 
-My personal repository with Python solutions and explanations for LeetCode problems.
+Just my LeetCode solutions in Python. I try to solve something every day and write down how I got to the answer, mostly for myself but maybe it's useful to someone else too.
 
-## 📊 Progress
-- **Easy:** 10
-- **Medium:** 5
-- **Hard:** 1
-- ──────────
-- **Total:** 16
+LeetCode: [your profile link]
 
-## 🗂 Structure
-Solutions are organized by difficulty level (problem descriptions and explanations are included inside each file):
-- `easy/`
-- `medium/`
-- `hard/`
+## Progress
+- Easy: 10
+- Medium: 5
+- Hard: 1
+- Total: 16
+- Streak: 4 days (last update: 2026-12-14)
+
+## Structure
+Sorted by difficulty. Each file has the problem link, a short description and my approach + complexity.
