@@ -6,12 +6,12 @@ Just my LeetCode solutions in Python. I try to solve something every day and wri
 🧑‍💻 LeetCode: https://leetcode.com/u/Hhfc47slh0/
 
 ## Progress 📈
-- Easy: 10
-- Medium: 5
+- Easy: 11
+- Medium: 6
 - Hard: 1
-- Total: 16
+- Total: 18
 
-🔥 Streak: 4 days (last update: 2026-12-14)
+🔥 Streak: 5 days (last update: 2026-12-14)
 
 ## Structure 📁
 Sorted by difficulty. Each file has the problem link, a short description and my approach + complexity.
