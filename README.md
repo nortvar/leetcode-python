@@ -14,4 +14,4 @@ Just my LeetCode solutions in Python. I try to solve something every day and wri
 🔥 Streak: 5 days (last update: 2026-12-14)
 
 ## Structure 📁
-Sorted by difficulty. Each file has the problem link, a short description and my approach + complexity.
+Sorted by difficulty. Each file has the problem link, a short description and my approach.
