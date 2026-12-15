@@ -5,11 +5,13 @@ Just my LeetCode solutions in Python. I try to solve something every day and wri
 
 🧑‍💻 LeetCode: https://leetcode.com/u/Hhfc47slh0/
 
+ 🏆 **Global Rank:** `4,931,004` (Top 5M)
+
 ## Progress 📈
 - Easy: 12
-- Medium: 6
+- Medium: 7
 - Hard: 1
-- Total: 19
+- Total: 20
 
 🔥 Streak: 6 days (last update: 2026-12-15)
 
