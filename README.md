@@ -5,15 +5,15 @@ Just my LeetCode solutions in Python. I try to solve something every day and wri
 
 🧑‍💻 LeetCode: https://leetcode.com/u/Hhfc47slh0/
 
- 🏆 **Global Rank:** `4,487,429` (Top 5M)
+ 🏆 **Global Rank:** `4,303,173` (Top 5M)
 
 ## Progress 📈
-- Easy: 15
-- Medium: 8
+- Easy: 16
+- Medium: 9
 - Hard: 1
-- Total: 24
+- Total: 26
 
-🔥 Streak: 8 days (last update: 2026-12-17)
+🔥 Streak: 9 days (last update: 2026-12-18)
 
 ## Structure 📁
 Sorted by difficulty. Each file has the problem link, a short description and my approach.
