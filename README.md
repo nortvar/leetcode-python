@@ -19,5 +19,5 @@ Just my LeetCode solutions in Python. I try to solve something every day and wri
 Sorted by difficulty. Each file has the problem link, a short description and my approach.
 
 ## 🏆 Contests
-- **Biweekly Contest 198** (Dec 19, 2026): **2/4 solved** (Q1, Q2 — 7 pts, Rank 12,993 before rejudge)
+- **Biweekly Contest 198** (Dec 19, 2026): **2/4 solved** (Q1, Q2 — 7 pts, Rank 12,993 / 26,215 before rejudge)
 
