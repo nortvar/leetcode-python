@@ -9,11 +9,11 @@ Just my LeetCode solutions in Python. I try to solve something every day and wri
 
 ## Progress 📈
 - Easy: 19
-- Medium: 11
+- Medium: 12
 - Hard: 1
-- Total: 31
+- Total: 32
 
-🔥 Streak: 12 days (last update: 2026-12-21)
+🔥 Streak: 13 days (last update: 2026-12-22)
 
 ## Structure 📁
 Sorted by difficulty. Each file has the problem link, a short description and my approach.
