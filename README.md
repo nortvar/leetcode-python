@@ -8,12 +8,12 @@ Just my LeetCode solutions in Python. I try to solve something every day and wri
  🏆 **Global Rank:** `3,778,617` (Top 4M)
 
 ## Progress 📈
-- Easy: 19
+- Easy: 20
 - Medium: 12
 - Hard: 1
-- Total: 32
+- Total: 33
 
-🔥 Streak: 13 days (last update: 2026-12-22)
+🔥 Streak: 14 days (last update: 2026-12-23)
 
 ## Structure 📁
 Sorted by difficulty. Each file has the problem link, a short description and my approach.
