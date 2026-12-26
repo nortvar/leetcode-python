@@ -3,7 +3,7 @@
 
 Just my LeetCode solutions in Python. I try to solve something every day and write down how I got to the answer, mostly for myself but maybe it's useful to someone else too.
 
-🧑‍💻 LeetCode: https://leetcode.com/u/Hhfc47slh0/
+🧑‍💻 LeetCode: [nortvar](https://leetcode.com/u/Hhfc47slh0/)
 
  🏆 **Global Rank:** `3,541,331` (Top 4M)
 
