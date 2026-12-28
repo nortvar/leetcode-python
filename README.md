@@ -5,7 +5,7 @@ Just my LeetCode solutions in Python. I try to solve something every day and wri
 
 🧑‍💻 LeetCode: [nortvar](https://leetcode.com/u/Hhfc47slh0/)
 
- 🏆 **Global Rank:** `3,433,952` (Top 4M)
+ 🏆 **Global Rank:** `3,384,547` (Top 4M)
 
  📊 **Contest Rating:** 1,480 (Attended: 1)
 
