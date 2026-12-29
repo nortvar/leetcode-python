@@ -10,12 +10,12 @@ Just my LeetCode solutions in Python. I try to solve something every day and wri
  📊 **Contest Rating:** 1,480 (Attended: 1)
 
 ## Progress 📈
-- Easy: 25
+- Easy: 26
 - Medium: 13
 - Hard: 1
-- Total: 39
+- Total: 40
 
-🔥 Streak: 19 days (last update: 2026-12-28)
+🔥 Streak: 20 days (last update: 2026-12-29)
 
 ## Structure 📁
 Sorted by difficulty. Each file has the problem link, a short description and my approach.
